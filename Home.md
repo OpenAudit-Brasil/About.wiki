@@ -1,6 +1,6 @@
 # 🛰 OpenAudit Brasil
 
-<img width="1431" height="407" alt="Logo OpenAudit Brasil" src="https://raw.githubusercontent.com/OpenAudit-Brasil/About/refs/heads/main/assets/logo-full.png" />
+<img width="1431" height="307" alt="Logo OpenAudit Brasil" src="https://raw.githubusercontent.com/OpenAudit-Brasil/About/refs/heads/main/assets/logo-full.png" />
 
 
 Infraestrutura aberta para **análise responsável**, **reprodutível** e **auditável** de dados públicos.
